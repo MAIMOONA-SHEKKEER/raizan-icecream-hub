@@ -1,0 +1,16 @@
+In my existing raizan-icecream-hub Next.js project, integrate the supplied animation into the homepage section headed “From milk to magic.” Make the changes directly in the project.
+
+Find the section by its rendered text, including cases where “magic.” is wrapped in an emphasis or styled element. Preserve its exact heading, accent style, existing copy, process steps, links and scroll interactions. Reuse its current illustration area. If the section is missing, locate any existing process section first. Add a single “From milk to magic.” section below the product showcase only if no equivalent exists. Keep any existing homepage hero and its video unchanged.
+
+From this kit copy only the two assets into the following matching paths under the project's existing public directory, skipping any identical files. Never replace the public directory. Do not include the ZIP or this prompt in the site.
+
+public/milk-to-magic/glaze.mp4
+public/milk-to-magic/poster.webp
+
+Use /milk-to-magic/glaze.mp4 and /milk-to-magic/poster.webp as the browser URLs. Use a native video with muted and playsInline. Keep the square frame intact using aspect-ratio: 1 / 1 and object-fit: contain. Match the surrounding rounded corners. Avoid extra cards or a second logo. Place the video beside the process copy on desktop and below the heading on mobile, respecting the existing reading order. Keep all content visible at small screen widths.
+
+Use the project's existing motion utilities or a small isolated client component. Keep the rest of the page server-rendered where applicable. Show the poster while loading. Defer the MP4 request until this section approaches the viewport. Start once at least 40% of the video is visible. Pause offscreen and resume from the same time on return unless the visitor paused it or playback already ended. Avoid restarts on renders and clean up observers and event listeners.
+
+Keep the final frame visible at the end. Provide a keyboard-accessible play, pause or replay button with a clear label, visible focus and no overlap with the cup logo. When reduced motion is enabled or autoplay is blocked, keep the poster visible and allow manual play. On a media error, show the poster with meaningful alternative text and hide unusable controls. Do not add another animation library, ingredient claims or production claims.
+
+Verify the asset URLs, mobile and desktop layout, playback on scroll, manual pause and replay, and the reduced-motion fallback. Check that the hero and the mobile menu still work. Run the project's existing lint and build scripts using pnpm. Summarize changed files and any unverified checks. Do not deploy, commit or push.

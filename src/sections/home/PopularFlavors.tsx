@@ -15,7 +15,7 @@ const PopularFlavors = () => {
         />
 
         <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
-          {flavors?.slice(0, 8).map((product) => (
+          {flavors.map((product) => (
             <ProductCard
               key={product.id}
               slug={product.slug}

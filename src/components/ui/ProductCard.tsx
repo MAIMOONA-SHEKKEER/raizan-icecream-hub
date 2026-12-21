@@ -32,7 +32,7 @@ const ProductCard = ({
           src={image}
           alt={name}
           fill
-          className="object-cover"
+          className="object-cover transition duration-700 ease-out group-hover:scale-105 group-hover:rotate-1"
           sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
         />
       </div>

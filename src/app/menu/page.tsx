@@ -1,7 +1,6 @@
 import Container from "@/components/common/Container";
 import PageHero from "@/components/common/PageHero";
-import ProductCard from "@/components/ui/ProductCard";
-import { flavors } from "@/data/flavors";
+import ProductGrid from "@/components/ui/ProductGrid";
 import MotionSection from "@/components/common/MotionSection";
 
 export default function MenuPage() {
@@ -18,19 +17,7 @@ export default function MenuPage() {
       <MotionSection delay={0.1}>
         <section className="py-12 md:py-20">
           <Container>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
-              {flavors.map((product) => (
-                <ProductCard
-                  key={product.id}
-                  slug={product.slug}
-                  name={product.name}
-                  category={product.category}
-                  description={product.description}
-                  image={product.image}
-                  flavorsAvailable={product.flavorsAvailable}
-                />
-              ))}
-            </div>
+            <ProductGrid />
           </Container>
         </section>
       </MotionSection>

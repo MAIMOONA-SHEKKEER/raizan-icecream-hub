@@ -1,4 +1,6 @@
 import Image from "next/image";
+import type { Metadata } from "next";
+import ProductCard from "@/components/ui/ProductCard";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Container from "@/components/common/Container";
@@ -9,6 +11,12 @@ type ProductPageProps = {
     slug: string;
   }>;
 };
+
+export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const product = flavors.find((item) => item.slug === slug);
+  return product ? { title: `${product.name} | Raizan Ice Cream Hub`, description: product.description } : {};
+}
 
 export default async function ProductDetailsPage({ params }: ProductPageProps) {
   const { slug } = await params;
@@ -55,7 +63,7 @@ export default async function ProductDetailsPage({ params }: ProductPageProps) {
               {product.description}
             </p>
 
-            <div className="mt-8">
+            {product.flavorsAvailable.length > 0 && <div className="mt-8">
               <h2 className="text-lg font-bold text-zinc-900">
                 Available Flavors
               </h2>
@@ -69,7 +77,7 @@ export default async function ProductDetailsPage({ params }: ProductPageProps) {
                   </span>
                 ))}
               </div>
-            </div>
+            </div>}
 
             <div className="mt-10 rounded-3xl bg-pink-50 p-6">
               <h3 className="text-lg font-bold text-zinc-900">
@@ -93,6 +101,7 @@ export default async function ProductDetailsPage({ params }: ProductPageProps) {
             </div>
           </div>
         </div>
+        <div className="mt-20"><h2 className="text-3xl font-bold text-stone-900">Discover more GLAZE</h2><div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{flavors.filter((item) => item.slug !== product.slug).sort((a, b) => Number(b.category === product.category) - Number(a.category === product.category)).slice(0, 3).map((item) => <ProductCard key={item.slug} {...item} />)}</div></div>
       </Container>
     </section>
   );

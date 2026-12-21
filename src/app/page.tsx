@@ -1,3 +1,4 @@
+import MilkStory from "@/sections/home/MilkStory";
 import HeroSection from "@/sections/home/HeroSection";
 import PopularFlavors from "@/sections/home/PopularFlavors";
 import WhyChooseUs from "@/sections/home/WhyChooseUs";
@@ -16,6 +17,8 @@ export default function HomePage() {
       <MotionSection delay={0.1}>
         <PopularFlavors />
       </MotionSection>
+
+      <MilkStory />
 
       <MotionSection delay={0.15}>
         <WhyChooseUs />
