@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 type ProductCardProps = {
+  index?: number;
   slug: string;
   name: string;
   category: string;
@@ -14,6 +15,7 @@ type ProductCardProps = {
 };
 
 const ProductCard = ({
+  index = 0,
   slug,
   name,
   category,
@@ -23,16 +25,19 @@ const ProductCard = ({
 }: ProductCardProps) => {
   return (
     <motion.div
-      whileHover={{ y: -6, scale: 1.01 }}
-      transition={{ duration: 0.2 }}
-      className="group overflow-hidden rounded-3xl border border-pink-100 bg-white shadow-sm"
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.1 }}
+      whileHover={{ y: -6 }}
+      transition={{ duration: 0.45, delay: Math.min(index * 0.06, 0.42) }}
+      className="group overflow-hidden rounded-3xl border border-white bg-white shadow-[0_12px_35px_rgba(99,54,55,0.08)]"
     >
       <div className="relative h-44 w-full bg-pink-50 sm:h-52">
         <Image
           src={image}
           alt={name}
           fill
-          className="object-cover transition duration-700 ease-out group-hover:scale-105 group-hover:rotate-1"
+          className="object-cover transition duration-700 ease-out group-hover:scale-105"
           sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
         />
       </div>

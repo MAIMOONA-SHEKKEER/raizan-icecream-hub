@@ -1,35 +1,9 @@
 import Container from "@/components/common/Container";
-import SectionTitle from "@/components/common/SectionTitle";
+import GlazeFilm from "@/components/common/GlazeFilm";
+import MotionSection from "@/components/common/MotionSection";
 import ProductCard from "@/components/ui/ProductCard";
 import { flavors } from "@/data/flavors";
 
-const PopularFlavors = () => {
-  return (
-    <section className="py-12 md:py-20">
-      <Container>
-        <SectionTitle
-          badge="GLAZE Product Range"
-          title="Explore Our Popular Products"
-          description="From cups to choco bars, donuts, and family packs — GLAZE offers a wide range of frozen dessert experiences."
-          align="center"
-        />
-
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
-          {flavors.map((product) => (
-            <ProductCard
-              key={product.id}
-              slug={product.slug}
-              name={product.name}
-              category={product.category}
-              description={product.description}
-              image={product.image}
-              flavorsAvailable={product.flavorsAvailable}
-            />
-          ))}
-        </div>
-      </Container>
-    </section>
-  );
-};
-
-export default PopularFlavors;
+export default function PopularFlavors() {
+  return <section className="story-collection overflow-hidden py-16 md:py-24"><Container><div className="story-layout"><MotionSection><span className="eyebrow">THE GLAZE COLLECTION</span><h2 className="hero-title mt-4 text-5xl sm:text-6xl">A little joy in <em>every form.</em></h2><p className="mt-6 max-w-md text-lg leading-8 text-stone-600">From cups and cones to family favourites, there is a GLAZE moment for everyone.</p></MotionSection><GlazeFilm chapter="03-products" className="story-film" /></div><div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">{flavors.filter(product => !["glaze-pops", "glaze-icecubes"].includes(product.slug)).map((product, index) => <ProductCard key={product.id} {...product} index={index} />)}</div></Container></section>;
+}

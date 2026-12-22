@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import Navbar from "./Navbar";
 import { navLinks } from "@/data/navLinks";
@@ -15,7 +16,7 @@ const Header = () => {
           href="/"
           className="text-xl font-extrabold tracking-tight text-pink-600 sm:text-2xl"
         >
-          Raizan Ice Cream Hub
+          <Image src="/glaze-story/glaze-ice-cream.png" alt="GLAZE Ice Cream ? Raizan Ice Cream Hub" width={112} height={64} className="h-12 w-auto object-contain mix-blend-multiply" priority />
         </Link>
 
         <div className="hidden md:block">
@@ -33,6 +34,8 @@ const Header = () => {
 
         <button
           type="button"
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation"
           onClick={() => setIsOpen((prev) => !prev)}
           className="rounded-lg border border-pink-200 px-3 py-2 text-sm font-medium text-pink-600 md:hidden"
         >
@@ -41,7 +44,7 @@ const Header = () => {
       </div>
 
       {isOpen && (
-        <div className="border-t border-pink-100 bg-white md:hidden">
+        <div id="mobile-navigation" className="border-t border-pink-100 bg-white md:hidden">
           <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-4">
             {navLinks.map((link) => (
               <Link

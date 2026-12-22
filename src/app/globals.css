@@ -19,3 +19,21 @@ body { background: #fffaf5; color: #382521; }
 .hero-logo { height: 480px; object-position: center; }
 @media (max-width: 640px) { .hero-logo { height: 330px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+/* The films keep their original square frame, with coordinated chapter colours. */
+.story-hero { background: linear-gradient(135deg, #fffaf3 0%, #fbe7e9 55%, #f8e8ef 100%); }
+.story-milk { background: linear-gradient(180deg, #f8e8ef 0%, #fdf0ed 100%); }
+.story-collection { background: linear-gradient(180deg, #fdf0ed 0%, #fffaf4 30%, #fff7f3 100%); }
+.story-pops { background: linear-gradient(180deg, #fff7f3, #fce8df 65%, #edf5f4); }
+.story-ice { background: linear-gradient(180deg, #edf5f4, #e6f5fa 65%, #fffaf5); }
+.story-layout { display: grid; align-items: center; gap: 2.5rem; }
+.story-film { width: min(100%, 590px) !important; justify-self: center; }
+.story-film video { mix-blend-mode: multiply; }
+.story-film button { transition: background-color .2s, transform .2s; }
+.story-film button:hover { background: #ffe4ec !important; transform: translateY(-2px); }
+@media (min-width: 1024px) { .story-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 4rem; } }
+html, body { overflow-x: clip; }
+.story-film video {
+  mask-image: linear-gradient(to right, transparent, #000 2%, #000 98%, transparent), linear-gradient(to bottom, transparent, #000 2%, #000 98%, transparent);
+  mask-composite: intersect;
+}

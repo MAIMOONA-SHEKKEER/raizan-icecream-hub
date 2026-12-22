@@ -36,8 +36,8 @@ export const allPossibleFlavors = [
 ];
 
 export const flavors = [
-  { id: 9, slug: "glaze-icecubes", name: "GLAZE Icecubes", category: "Frozen Refreshments", description: "Discover GLAZE Icecubes, a cool new addition to the GLAZE range. Contact us to learn more.", image: "/images/products/glaze-icecubes-placeholder.png", flavorsAvailable: [] },
-  { id: 10, slug: "glaze-pops", name: "GLAZE Pops", category: "Frozen Refreshments", description: "Discover GLAZE Pops, a playful addition to the GLAZE range. Contact us to learn more.", image: "/images/products/milk-candy.jpeg", flavorsAvailable: [] },
+  { id: 9, slug: "glaze-icecubes", name: "GLAZE Icecubes", category: "Frozen Refreshments", description: "Discover GLAZE Icecubes, a cool new addition to the GLAZE range. Contact us to learn more.", image: "/glaze-story/05-icecubes.webp", flavorsAvailable: [] },
+  { id: 10, slug: "glaze-pops", name: "GLAZE Pops", category: "Frozen Refreshments", description: "Discover GLAZE Pops, a playful addition to the GLAZE range. Contact us to learn more.", image: "/glaze-story/04-pops.webp", flavorsAvailable: [] },
   {
     id: 1,
     slug: "glaze-ice-cream-cup",

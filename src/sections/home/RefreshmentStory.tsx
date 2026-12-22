@@ -1,0 +1,8 @@
+import Container from "@/components/common/Container";
+import GlazeFilm from "@/components/common/GlazeFilm";
+import MotionSection from "@/components/common/MotionSection";
+import Button from "@/components/common/Button";
+
+export default function RefreshmentStory() {
+  return <><section className="story-pops overflow-hidden"><Container><div className="story-layout py-16 md:py-24"><MotionSection><span className="eyebrow">A LITTLE SPLASH OF SUMMER</span><h2 className="hero-title mt-4 text-5xl sm:text-6xl">Meet <em>Glaze Pops.</em></h2><p className="mt-6 max-w-md text-lg leading-8 text-stone-600">A playful addition to the GLAZE range, made for moments that call for a little refreshment.</p><div className="mt-8 flex flex-wrap gap-3"><Button href="/menu/glaze-pops">Discover Glaze Pops</Button><Button href="/contact" variant="secondary">Enquire now</Button></div></MotionSection><GlazeFilm chapter="04-pops" className="story-film" /></div></Container></section><section className="story-ice overflow-hidden"><Container><div className="story-layout py-16 md:py-24"><MotionSection><span className="eyebrow">A COOL NEW MOMENT</span><h2 className="hero-title mt-4 text-5xl sm:text-6xl">Discover <em>Glaze Icecubes.</em></h2><p className="mt-6 max-w-md text-lg leading-8 text-stone-600">A cool new addition to the GLAZE range. Get in touch to learn more.</p><div className="mt-8 flex flex-wrap gap-3"><Button href="/menu/glaze-icecubes">Discover Glaze Icecubes</Button><Button href="/contact" variant="secondary">Enquire now</Button></div></MotionSection><GlazeFilm chapter="05-icecubes" className="story-film" /></div></Container></section></>;
+}

@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "Raizan Ice Cream Hub",
   description:
     "Delicious handcrafted ice cream with modern flavors and joyful vibes.",
+  metadataBase: new URL("https://raizan-icecream-hub.vercel.app"),
+  openGraph: { images: [{ url: "/glaze-story/glaze-ice-cream.png", alt: "GLAZE Ice Cream" }] },
+  twitter: { card: "summary_large_image", images: ["/glaze-story/glaze-ice-cream.png"] },
 };
 
 export default function RootLayout({

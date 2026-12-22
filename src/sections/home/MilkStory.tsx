@@ -1,4 +1,7 @@
 import Container from "@/components/common/Container";
-import MilkStoryVideo from "@/components/common/MilkStoryVideo";
-const steps = ["Fresh milk", "Blending and mixing", "Chilling and churning", "Creamy ice cream formation", "Ready to enjoy"];
-export default function MilkStory() { return <section className="bg-[#f8eee9] py-20 md:py-28"><Container><div className="grid gap-12 lg:grid-cols-2"><div className="lg:sticky lg:top-28 lg:self-start"><span className="eyebrow">A LITTLE ICE CREAM WONDER</span><h2 className="hero-title mt-4 text-4xl sm:text-5xl">From milk to <em>magic.</em></h2><p className="mt-5 max-w-md leading-7 text-stone-600">A glimpse at the familiar journey from milk to a frozen treat, and the little moments of joy along the way.</p><MilkStoryVideo /></div><div className="divide-y divide-stone-300/70">{steps.map((step, i) => <div key={step} className="flex items-center gap-6 py-8 md:py-10"><span className="text-sm font-bold text-pink-700">0{i+1}</span><h3 className="text-2xl font-semibold text-stone-800">{step}</h3></div>)}<p className="pt-6 text-sm leading-6 text-stone-500">An illustrative ice cream journey; individual GLAZE products and production methods may differ.</p></div></div></Container></section> }
+import GlazeFilm from "@/components/common/GlazeFilm";
+import MotionSection from "@/components/common/MotionSection";
+
+export default function MilkStory() {
+  return <section className="story-milk overflow-hidden"><Container><div className="story-layout py-16 md:py-24"><MotionSection><span className="eyebrow">A LITTLE ICE CREAM WONDER</span><h2 className="hero-title mt-4 text-5xl sm:text-6xl">From milk to <em>magic.</em></h2><p className="mt-6 max-w-md text-lg leading-8 text-stone-600">A swirl of imagination, a touch of strawberry, and a little moment of joy. Follow the story as it unfolds.</p><p className="mt-5 max-w-md text-sm leading-6 text-stone-500">An illustrated story; ingredients and production methods vary by product.</p></MotionSection><GlazeFilm chapter="02-cup" className="story-film" /></div></Container></section>;
+}

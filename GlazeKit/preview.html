@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLAZE Ice Cream • Raizan Ice Cream Hub</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#451130;background:#fffaf7;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:3;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#fffbf8f7;border-bottom:1px solid #78264317;height:70px}
+.brand{font-size:18px;letter-spacing:-.7px;font-weight:750}.brand span{color:#ba1f55}nav{display:flex;gap:1.5rem}a{color:inherit;text-decoration:none}
+nav a{font-size:14px;font-weight:600;color:#865971;padding:12px 0;border-bottom:2px solid transparent}nav a[aria-current]{color:#b91956;border-color:#b91956}
+main section{background:var(--bg);color:rgb(var(--ink));min-height:calc(100svh - 70px);display:flex;align-items:center;scroll-margin-top:70px;padding:48px 6vw}
+.layout{width:100%;max-width:1230px;margin:auto;display:grid;grid-template-columns: .93fr 1.07fr;align-items:center;gap:4vw}
+.name{display:flex;align-items:center;gap:14px;font-size:12px;text-transform:uppercase;letter-spacing:2.4px;font-weight:700}.name:before{content:"";width:44px;height:2px;background:currentColor}
+h1,h2{font:normal clamp(3.2rem,6.5vw,6.3rem)/.98 Georgia,serif;letter-spacing:-.056em;margin:25px 0}
+em{color:#d22361}#ch5 em{color:#0478a4}#ch4 em{color:#eb561c}
+p{max-width:370px;font-size:clamp(16px,1.4vw,20px);color:rgba(var(--ink),.83);line-height:1.52;letter-spacing:-.013em;margin:0 0 27px}
+.next,button{display:inline-flex;align-items:center;justify-content:center;gap:17px;border-radius:100px;background:rgb(var(--ink));padding:15px 23px;color:white;font:600 14px Arial,sans-serif;cursor:pointer;border:0}
+.next span{font-size:18px}figure{margin:auto;width:min(100%,70svh);position:relative}
+video{width:100%;height:auto;aspect-ratio:1;display:block;object-fit:contain;border-radius:7%;box-shadow:0 14px 30px rgba(var(--ink),.12);background:#fff}
+figcaption{display:flex;align-items:center;justify-content:space-between;margin-top:17px;gap:1rem}
+button[hidden]{display:none}button{min-width:88px;min-height:44px;padding:10px 18px;color:inherit;border:1px solid rgba(var(--ink),.28);background:#ffffff91}
+progress{width:100%;flex:1;accent-color:rgb(var(--ink));height:4px;border:0;border-radius:9px;overflow:hidden}progress::-webkit-progress-bar{background:rgba(var(--ink),.11)}progress::-webkit-progress-value{background:rgb(var(--ink))}
+time{font:13px monospace;opacity:.82}button:hover{background:white}:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:860px){header{height:60px}.brand{font-size:16px}nav{gap:13px}nav a{font-size:0;padding:12px 2px}nav a:after{font-size:13px;content:attr(data-count)}main section{scroll-margin-top:60px;min-height:calc(100svh - 60px);padding:32px 6vw 36px}.layout{max-width:520px;grid-template-columns:1fr;gap:20px}figure{width:min(100%,53svh)}h1,h2{font-size:clamp(40px,9.4vw,61px);margin:12px 0 9px}h1 br,h2 br{display:none}.name{font-size:10px;letter-spacing:1.6px}p{font-size:16px;margin:0;max-width:480px}.next{display:none}figcaption{margin-top:9px}}
+@media(max-width:390px){nav{gap:8px}.brand{max-width:103px;line-height:1}}
+</style>
+<header><a class="brand" href="#ch1">Raizan <span>Ice Cream Hub</span></a><nav aria-label="Film chapters"><a href="#ch1" data-count="01" aria-label="Rainbow cone">Rainbow cone</a><a href="#ch2" data-count="02" aria-label="Strawberry cup">Strawberry cup</a><a href="#ch3" data-count="03" aria-label="The range">The range</a><a href="#ch4" data-count="04" aria-label="Glaze Pops">Glaze Pops</a><a href="#ch5" data-count="05" aria-label="Glaze Icecubes">Glaze Icecubes</a></nav></header><main>
+<section id="ch1" style="--ink:91,17,51;--bg:#fff2ed"><div class="layout">
+<div><div class="name">GLAZE Ice Cream &nbsp; / &nbsp; 01</div>
+<h1>One <em>rainbow</em><br> to go.</h1>
+<p>Follow a swirl of milk as it curls into a rainbow cone.</p>
+<a class="next" href="#ch2">Strawberry cup <span aria-hidden="true">↓</span></a></div>
+<figure><video muted playsinline preload="none" width="900" height="900" aria-label="Rainbow cone" data-base="public/glaze-story/01-cone" poster="public/glaze-story/01-cone.webp"></video>
+<figcaption><button hidden>Play</button><progress max="1" value="0" aria-label="Playback progress"></progress><time>0:00</time></figcaption>
+</figure></div></section>
+<section id="ch2" style="--ink:146,17,54;--bg:#ffedf1"><div class="layout">
+<div><div class="name">GLAZE Ice Cream &nbsp; / &nbsp; 02</div>
+<h2>From milk<br> to <em>magic.</em></h2>
+<p>The cone melts back into a pool of milk. A strawberry drops in and a new swirl fills the cup.</p>
+<a class="next" href="#ch3">The range <span aria-hidden="true">↓</span></a></div>
+<figure><video muted playsinline preload="none" width="900" height="900" aria-label="Strawberry cup" data-base="public/glaze-story/02-cup" poster="public/glaze-story/02-cup.webp"></video>
+<figcaption><button hidden>Play</button><progress max="1" value="0" aria-label="Playback progress"></progress><time>0:00</time></figcaption>
+</figure></div></section>
+<section id="ch3" style="--ink:101,19,52;--bg:#fff4ef"><div class="layout">
+<div><div class="name">GLAZE Ice Cream &nbsp; / &nbsp; 03</div>
+<h2>A cup and<br> <em>company.</em></h2>
+<p>Meet the GLAZE collection, from family packs and kulfi to bars, Sipup, Gudbud and cones.</p>
+<a class="next" href="#ch4">Glaze Pops <span aria-hidden="true">↓</span></a></div>
+<figure><video muted playsinline preload="none" width="900" height="900" aria-label="The range" data-base="public/glaze-story/03-products" poster="public/glaze-story/03-products.webp"></video>
+<figcaption><button hidden>Play</button><progress max="1" value="0" aria-label="Playback progress"></progress><time>0:00</time></figcaption>
+</figure></div></section>
+<section id="ch4" style="--ink:153,51,8;--bg:#fff3e1"><div class="layout">
+<div><div class="name">GLAZE Ice Cream &nbsp; / &nbsp; 04</div>
+<h2>Glaze <em>Pops.</em></h2>
+<p>Follow the strawberry from the cup to a trio of frosted fruit pops.</p>
+<a class="next" href="#ch5">Glaze Icecubes <span aria-hidden="true">↓</span></a></div>
+<figure><video muted playsinline preload="none" width="900" height="900" aria-label="Glaze Pops" data-base="public/glaze-story/04-pops" poster="public/glaze-story/04-pops.webp"></video>
+<figcaption><button hidden>Play</button><progress max="1" value="0" aria-label="Playback progress"></progress><time>0:00</time></figcaption>
+</figure></div></section>
+<section id="ch5" style="--ink:4,81,112;--bg:#eaf9ff"><div class="layout">
+<div><div class="name">GLAZE Ice Cream &nbsp; / &nbsp; 05</div>
+<h2>Glaze<br> <em>Icecubes.</em></h2>
+<p>A wave washes across the pops. Three clear cubes turn in the light.</p>
+<a class="next" href="#ch1">Back to the cone <span aria-hidden="true">↑</span></a></div>
+<figure><video muted playsinline preload="none" width="900" height="900" aria-label="Glaze Icecubes" data-base="public/glaze-story/05-icecubes" poster="public/glaze-story/05-icecubes.webp"></video>
+<figcaption><button hidden>Play</button><progress max="1" value="0" aria-label="Playback progress"></progress><time>0:00</time></figcaption>
+</figure></div></section></main><script>
+// No media source is attached until the section becomes active or a visitor presses Play.
+const records = new Set()
+let owner = null
+let pending = 0
+let reduced
+
+function queueUpdate() {
+  if (!pending) pending = requestAnimationFrame(update)
+}
+
+function score(el) {
+  const r = el.getBoundingClientRect()
+  const h = Math.min(r.bottom, innerHeight) - Math.max(0, r.top)
+  const w = Math.min(r.right, innerWidth) - Math.max(0, r.left)
+  if (h <= 0 || w <= 0 || !r.height || !r.width) return 0
+  return h / Math.min(innerHeight, r.height) * w / Math.min(innerWidth, r.width)
+}
+
+function activate(next) {
+  if (owner === next) return
+  if (owner) {
+    owner.manual = false
+    owner.media.pause()
+  }
+  owner = next
+}
+function update() {
+  pending = 0
+  let next = null
+  let best = 0.30
+  if (!document.hidden) {
+    for (const rec of records) {
+      const visible = score(rec.media)
+      if (rec === owner && rec.manual && visible > 0.1) {
+        next = rec
+        break
+      }
+      if (visible < 0.30) continue
+      const rank = visible + (rec === owner ? 0.07 : 0)
+      if (rank > best) { best = rank; next = rec }
+    }
+  }
+  activate(next)
+  if (!next || next.hold || next.media.ended || !next.media.paused || next.starting) return
+  if (next.manual || (!reduced.matches && !navigator.connection?.saveData)) next.start()
+}
+function onVisibility() {
+  if (document.hidden) activate(null)
+  else queueUpdate()
+}
+function onPreference() {
+  if (reduced.matches) activate(null)
+  queueUpdate()
+}
+function watch() {
+  reduced = matchMedia('(prefers-reduced-motion: reduce)')
+  reduced.addEventListener('change', onPreference)
+  document.addEventListener('visibilitychange', onVisibility)
+  window.addEventListener('scroll', queueUpdate, { passive: true, capture: true })
+  window.addEventListener('resize', queueUpdate)
+}
+function unwatch() {
+  reduced.removeEventListener('change', onPreference)
+  document.removeEventListener('visibilitychange', onVisibility)
+  window.removeEventListener('scroll', queueUpdate, true)
+  window.removeEventListener('resize', queueUpdate)
+  cancelAnimationFrame(pending)
+  pending = 0
+}
+
+function mountGlaze(media, button, base) {
+  if (!records.size) watch()
+  let disposed = false
+  media.muted = true
+  const rec = { media, manual: false, hold: false, starting: false, start }
+  const label = () => {
+    const action = media.error ? 'Retry' : media.ended ? 'Replay' : media.paused ? 'Play' : 'Pause'
+    button.textContent = action
+    button.setAttribute('aria-label', action + ' · ' + (media.getAttribute('aria-label') || 'GLAZE'))
+  }
+  function failed() {
+    rec.hold = true
+    rec.manual = false
+    label()
+  }
+  async function start() {
+    rec.starting = true
+    try {
+      if (!media.hasAttribute('src') || media.error) {
+        const small = matchMedia('(max-width: 680px)').matches || navigator.connection?.saveData
+        media.src = base + (small ? '-small' : '') + '.mp4'
+      }
+      if (media.ended) media.currentTime = 0
+      await media.play()
+      if (owner !== rec) media.pause()
+    } catch (e) {
+      if (!disposed && owner === rec && e.name !== 'AbortError') failed()
+    } finally {
+      rec.starting = false
+      if (!disposed) label()
+    }
+  }
+  function click() {
+    activate(rec)
+    if (!media.paused) {
+      rec.manual = false
+      rec.hold = true
+      media.pause()
+    } else {
+      rec.manual = true
+      rec.hold = false
+      start()
+    }
+  }
+  function end() {
+    rec.manual = false
+    rec.hold = true
+    label()
+  }
+  const observer = typeof IntersectionObserver === 'function'
+    ? new IntersectionObserver(queueUpdate, { threshold: [0, .1, .3, .5, .75, 1] }) : null
+  observer?.observe(media)
+  records.add(rec)
+  button.addEventListener('click', click)
+  media.addEventListener('play', label)
+  media.addEventListener('pause', label)
+  media.addEventListener('ended', end)
+  media.addEventListener('error', failed)
+  button.hidden = false
+  label()
+  queueUpdate()
+  return () => {
+    disposed = true
+    observer?.disconnect()
+    if (owner === rec) activate(null)
+    records.delete(rec)
+    button.removeEventListener('click', click)
+    media.removeEventListener('play', label)
+    media.removeEventListener('pause', label)
+    media.removeEventListener('ended', end)
+    media.removeEventListener('error', failed)
+    button.hidden = true
+    media.pause()
+    media.removeAttribute('src')
+    media.load()
+    if (!records.size) unwatch()
+    else queueUpdate()
+  }
+}
+
+const nav = [...document.querySelectorAll('nav a')]
+const movies = [...document.querySelectorAll('video')]
+movies.forEach((movie,i) => {
+ const figure = movie.parentElement
+ mountGlaze(movie, figure.querySelector('button'),movie.dataset.base)
+ movie.addEventListener('timeupdate', () => {
+  figure.querySelector('progress').value = movie.currentTime / movie.duration || 0
+  figure.querySelector('time').textContent = '0:' + String(Math.floor(movie.currentTime)).padStart(2,'0')
+ })
+})
+function indicate(){
+ const visible = movies.map(score)
+ const here = visible.indexOf(Math.max(...visible))
+ nav.forEach((a,i) => i === here ? a.setAttribute('aria-current','step') : a.removeAttribute('aria-current'))
+}
+window.addEventListener('scroll',indicate, {passive:true})
+indicate()
+</script></html>
