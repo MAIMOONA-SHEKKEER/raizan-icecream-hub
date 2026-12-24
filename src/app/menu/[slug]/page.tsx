@@ -43,7 +43,7 @@ export default async function ProductDetailsPage({ params }: ProductPageProps) {
               src={product.image}
               alt={product.name}
               fill
-              className="object-cover"
+              className="object-contain"
               sizes="(max-width: 1024px) 100vw, 50vw"
               priority
             />
@@ -106,3 +106,4 @@ export default async function ProductDetailsPage({ params }: ProductPageProps) {
     </section>
   );
 }
+

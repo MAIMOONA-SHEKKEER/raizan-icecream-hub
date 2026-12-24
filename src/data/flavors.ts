@@ -45,7 +45,7 @@ export const flavors = [
     category: "Cup Ice Cream",
     description:
       "Smooth and creamy ice cream cups crafted for everyday enjoyment. Available in a variety of classic and fruity flavors for a rich and satisfying dessert experience.",
-    image: "/images/products/cup.jpeg",
+    image: "/images/products/WhatsApp Image 2026-12-24 at 1.01.08 PM (1).jpeg",
     flavorsAvailable: ["Vanilla", "Strawberry", "Mango", "Pista"],
   },
 
@@ -76,7 +76,7 @@ export const flavors = [
     category: "Kulfi",
     description:
       "A traditional frozen delight made with rich dairy goodness and authentic kulfi flavor. Creamy, refreshing, and loved by all ages.",
-    image: "/images/products/kulfi.jpeg",
+    image: "/images/products/WhatsApp Image 2026-12-24 at 1.00.47 PM (1).jpeg",
     flavorsAvailable: ["Kulfi"],
   },
 
@@ -87,7 +87,7 @@ export const flavors = [
     category: "Ice Cream Bar",
     description:
       "Rich creamy ice cream coated in a crunchy chocolate layer, delivering the perfect balance of smoothness and chocolate indulgence.",
-    image: "/images/products/chocobar.jpeg",
+    image: "/images/products/WhatsApp Image 2026-12-24 at 1.00.47 PM (1).jpeg",
     flavorsAvailable: ["Chocolate"],
   },
 
@@ -140,7 +140,8 @@ export const flavors = [
     category: "Cone",
     description:
       "Creamy ice cream served in a crispy cone, combining rich flavor and crunchy texture in every bite.",
-    image: "/images/products/cone.jpeg",
+    image: "/images/products/WhatsApp Image 2026-12-24 at 1.01.02 PM.jpeg",
     flavorsAvailable: ["Vanilla", "Strawberry", "Mango", "Chocolate", "Butterscotch"],
   },
 ];
+

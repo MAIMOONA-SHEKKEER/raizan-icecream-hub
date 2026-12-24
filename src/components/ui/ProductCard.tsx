@@ -47,7 +47,6 @@ const ProductCard = ({
           <span className="rounded-full bg-zinc-100 px-3 py-1 text-[11px] font-medium text-zinc-600 sm:text-xs">
             {category}
           </span>
-         
         </div>
 
         <h3 className="text-lg font-bold text-zinc-900 sm:text-xl">{name}</h3>
